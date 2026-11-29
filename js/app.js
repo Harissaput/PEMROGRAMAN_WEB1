@@ -4,6 +4,7 @@
 console.log("p09 JavaScript aktif");
 console.log("P10 JavaScript aktif");
 console.log("P11 JavaScript aktif");
+console.log("P12 JavaScript aktif");
 
 
 // 1. DATA PRODUK UMKM

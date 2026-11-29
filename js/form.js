@@ -123,7 +123,9 @@ form.addEventListener("submit", (event) => {
   tampilkanPreview();
 });
 
-// 6. TAMBAHAN BARU P12 Muat preferensi saat halaman siap
+
+
+// 6. P12 Muat preferensi saat halaman siap
 document.addEventListener("DOMContentLoaded", () => {
   muatPreferensi();
 });

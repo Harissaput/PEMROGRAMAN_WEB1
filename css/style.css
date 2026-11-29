@@ -934,3 +934,8 @@ word-break: break-word;
 .form-feedback.success {
   color: #166534;
 }
+
+/* p13  warna status*/
+.catalog-status.loading { background: #fff3cd; color: #664d03; padding: 8px 12px; border-radius: 8px; }
+.catalog-status.success { background: #d1e7dd; color: #0f5132; padding: 8px 12px; border-radius: 8px; }
+.catalog-status.error   { background: #f8d7da; color: #842029; padding: 8px 12px; border-radius: 8px; }

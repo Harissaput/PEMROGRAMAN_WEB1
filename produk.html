@@ -177,6 +177,28 @@
 
 <!-- p10 end -->
 
+<!-- p13 start -->
+<section class="section" aria-labelledby="p13-title">
+  <h2 id="p13-title">Produk dari Data JSON</h2>
+  
+  <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+  <p id="p13-ringkasan">Menunggu data produk.</p>
+  <p id="p13-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
+  
+  <!-- tombol filter -->
+  <div class="filter-bar" aria-label="Filter kategori P13">
+    <button type="button" class="filter-button is-active" data-p13-filter="Semua">Semua</button>
+    <button type="button" class="filter-button" data-p13-filter="Kopi">Kopi</button>
+    <button type="button" class="filter-button" data-p13-filter="Bundling">Bundling</button>
+    <button type="button" class="filter-button" data-p13-filter="Makanan">Makanan</button>
+  </div>
+
+  <div id="p13-grid" class="js-product-grid"></div>
+</section>
+
+</section>
+<!-- P13 end -->
+
     <!-- PRODUK DARI DATA JAVASCRIPT SECTION END -->
 
   </main>
@@ -190,6 +212,8 @@
 
   <!-- SCRIPT SECTION START -->
   <script src="js/app.js" defer></script>
+  <!-- SCRIPT p13 -->
+  <script type="module" src="js/catalog-api.js"></script>
   <!-- SCRIPT SECTION END -->
 
 </body>

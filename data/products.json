@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kopara-kampung",
+    "name": "Kopara Kampung",
+    "category": "Kopi",
+    "price": 85000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kopi khas KOPARA dari biji pegunungan dengan rasa seimbang dan aroma manis."
+  },
+  {
+    "id": "robusta-temanggung",
+    "name": "Robusta Temanggung",
+    "category": "Kopi",
+    "price": 65000,
+    "stock": 4,
+    "featured": false,
+    "description": "Robusta pekat untuk susu, espresso blend, dan minuman dingin."
+  },
+  {
+    "id": "paket-instan-kopara",
+    "name": "Paket Instan Kopara",
+    "category": "Bundling",
+    "price": 125000,
+    "stock": 12,
+    "featured": false,
+    "description": "Paket kopi instan KOPARA yang praktis dan hemat, siap diseduh kapan saja."
+  },
+  {
+    "id": "americano",
+    "name": "Americano",
+    "category": "Kopi",
+    "price": 125000,
+    "stock": 4,
+    "featured": false,
+    "description": "Americano dengan body kuat dan sentuhan mangga segar, diseduh cepat."
+  }
+]

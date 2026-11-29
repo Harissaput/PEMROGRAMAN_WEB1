@@ -91,7 +91,9 @@
                 type="email"
                 autocomplete="email"
                 required
+                aria-describedby="email-error"
               />
+              <p id="email-error" class="field-error" aria-live="polite"></p>
             </div>
 
             <div class="field">
@@ -151,15 +153,17 @@
             <div class="field">
               <label for="pesan">Pesan</label>
               <textarea
-                id="pesan"
-                name="pesan"
-                rows="5"
-                required
-                minlength="10"
+               id="pesan"
+               name="pesan"
+               rows="5"
+               required
+               minlength="20"
+               aria-describedby="pesan-error"
               ></textarea>
             </div>
             <div class="field">
          <label>
+         
          <input type="checkbox" id="setuju" name="setuju" required />
           Saya menyetujui data ini dipreview.
          </label>
@@ -167,7 +171,7 @@
          </div>
 
           <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
-
+           
             
 
             <button type="submit" class="cta-button form-submit">
