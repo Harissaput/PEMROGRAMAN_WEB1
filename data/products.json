@@ -32,7 +32,81 @@
     "category": "Kopi",
     "price": 125000,
     "stock": 4,
-    "featured": false,
+    "featured": false, 
     "description": "Americano dengan body kuat dan sentuhan mangga segar, diseduh cepat."
+  },
+  {
+    "id": "croissant-butter",
+    "name": "Butter Croissant",
+    "category": "Makanan",
+    "price": 24000,
+    "stock": 10,
+    "featured": true,
+    "description": "Croissant renyah berlapis dengan aroma mentega gurih, dipanggang hangat setiap pagi."
+  },
+  {
+    "id": "kentang-goreng-truffle",
+    "name": "Truffle French Fries",
+    "category": "Makanan",
+    "price": 28000,
+    "stock": 15,
+    "featured": false,
+    "description": "Kentang goreng renyah dengan balutan minyak truffle aromatik dan taburan keju parmesan."
+  },
+  {
+    "id": "pisang-goreng-aren",
+    "name": "Pisang Goreng Gula Aren",
+    "category": "Makanan",
+    "price": 20000,
+    "stock": 12,
+    "featured": true,
+    "description": "Pisang kepok manis berbalut tepung krispi dengan siraman saus gula aren kental."
+  },
+  {
+    "id": "chicken-katsu-don",
+    "name": "Chicken Katsu Don",
+    "category": "Makanan",
+    "price": 38000,
+    "stock": 8,
+    "featured": false,
+    "description": "Nasi hangat dengan ayam katsu renyah, telur lembut, dan siraman saus gurih manis."
+  },
+  {
+    "id": "brownies-cokelat",
+    "name": "Fudgy Choco Brownies",
+    "category": "Makanan",
+    "price": 22000,
+    "stock": 9,
+    "featured": false,
+    "description": "Brownies cokelat pekat dengan tekstur lembut di dalam dan renyah di bagian atas."
+  },
+  {
+    "id": "paket-pagi-pelan",
+    "name": "Paket Pagi Pelan",
+    "category": "Bundling",
+    "price": 36000,
+    "stock": 10,
+    "featured": true,
+    "description": "Perpaduan Kopi Tubruk Signature hangat dengan Butter Croissant renyah untuk mengawali hari."
+  },
+  {
+    "id": "paket-santai-sore",
+    "name": "Paket Santai Sore",
+    "category": "Bundling",
+    "price": 38000,
+    "stock": 8,
+    "featured": true,
+    "description": "Segarnya Cold Brew Aren dipadukan dengan Pisang Goreng Gula Aren yang manis dan renyah."
+  },
+  {
+    "id": "paket-teman-nugas",
+    "name": "Paket Teman Nugas",
+    "category": "Bundling",
+    "price": 45000,
+    "stock": 6,
+    "featured": false,
+    "description": "Kombinasi Americano yang kuat dan Truffle French Fries gurih untuk menemani fokus bekerja."
   }
 ]
+
+
